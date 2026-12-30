@@ -1,0 +1,361 @@
+{
+ "ب": [
+  {
+   "kata": "بناء",
+   "jenis": "isim"
+  },
+  {
+   "kata": "بطان",
+   "jenis": "isim"
+  },
+  {
+   "kata": "بضاع",
+   "jenis": "isim"
+  },
+  {
+   "kata": "بساط",
+   "jenis": "isim"
+  },
+  {
+   "kata": "بشار",
+   "jenis": "isim"
+  },
+  {
+   "kata": "بلاد",
+   "jenis": "isim"
+  },
+  {
+   "kata": "بحار",
+   "jenis": "isim"
+  },
+  {
+   "kata": "بغال",
+   "jenis": "isim"
+  },
+  {
+   "kata": "بيع",
+   "jenis": "isim"
+  },
+  {
+   "kata": "بغاء",
+   "jenis": "isim"
+  },
+  {
+   "kata": "بداي",
+   "jenis": "isim"
+  },
+  {
+   "kata": "بداع",
+   "jenis": "isim"
+  },
+  {
+   "kata": "بلاط",
+   "jenis": "isim"
+  },
+  {
+   "kata": "بطاق",
+   "jenis": "isim"
+  }
+ ],
+ "ل": [
+  {
+   "kata": "لقاء",
+   "jenis": "isim"
+  },
+  {
+   "kata": "لسان",
+   "jenis": "isim"
+  },
+  {
+   "kata": "لباس",
+   "jenis": "isim"
+  },
+  {
+   "kata": "لزام",
+   "jenis": "isim"
+  },
+  {
+   "kata": "لواء",
+   "jenis": "isim"
+  },
+  {
+   "kata": "لقاح",
+   "jenis": "isim"
+  },
+  {
+   "kata": "لحاف",
+   "jenis": "isim"
+  },
+  {
+   "kata": "لثام",
+   "jenis": "isim"
+  },
+  {
+   "kata": "لجام",
+   "jenis": "isim"
+  },
+  {
+   "kata": "لياق",
+   "jenis": "isim"
+  },
+  {
+   "kata": "لئام",
+   "jenis": "isim"
+  },
+  {
+   "kata": "لطائف",
+   "jenis": "isim"
+  },
+  {
+   "kata": "لباب",
+   "jenis": "isim"
+  },
+  {
+   "kata": "لقط",
+   "jenis": "isim"
+  }
+ ],
+ "ف": [
+  {
+   "kata": "فعل",
+   "jenis": "fiil"
+  },
+  {
+   "kata": "فتح",
+   "jenis": "fiil"
+  },
+  {
+   "kata": "فتن",
+   "jenis": "fiil"
+  },
+  {
+   "kata": "فرض",
+   "jenis": "fiil"
+  },
+  {
+   "kata": "فرح",
+   "jenis": "fiil"
+  },
+  {
+   "kata": "فرغ",
+   "jenis": "fiil"
+  },
+  {
+   "kata": "فرق",
+   "jenis": "fiil"
+  },
+  {
+   "kata": "فرش",
+   "jenis": "fiil"
+  },
+  {
+   "kata": "فسق",
+   "jenis": "fiil"
+  },
+  {
+   "kata": "فسد",
+   "jenis": "fiil"
+  },
+  {
+   "kata": "فشل",
+   "jenis": "fiil"
+  },
+  {
+   "kata": "فطر",
+   "jenis": "fiil"
+  },
+  {
+   "kata": "فزع",
+   "jenis": "fiil"
+  },
+  {
+   "kata": "فصل",
+   "jenis": "fiil"
+  },
+  {
+   "kata": "فهم",
+   "jenis": "fiil",
+   "harakat": {
+    "1": "i"
+   }
+  },
+  {
+   "kata": "فقد",
+   "jenis": "fiil",
+   "harakat": {
+    "2": "a"
+   }
+  },
+  {
+   "kata": "فرط",
+   "jenis": "fiil"
+  },
+  {
+   "kata": "فجر",
+   "jenis": "fiil"
+  },
+  {
+   "kata": "فضح",
+   "jenis": "fiil"
+  },
+  {
+   "kata": "فقه",
+   "jenis": "fiil"
+  },
+  {
+   "kata": "فني",
+   "jenis": "fiil"
+  },
+  {
+   "kata": "فرر",
+   "jenis": "fiil"
+  },
+  {
+   "kata": "فريق",
+   "jenis": "isim"
+  },
+  {
+   "kata": "فريض",
+   "jenis": "isim"
+  },
+  {
+   "kata": "فتيل",
+   "jenis": "isim"
+  },
+  {
+   "kata": "فساد",
+   "jenis": "isim"
+  },
+  {
+   "kata": "فقير",
+   "jenis": "isim"
+  },
+  {
+   "kata": "فخور",
+   "jenis": "isim"
+  },
+  {
+   "kata": "فواكه",
+   "jenis": "isim"
+  },
+  {
+   "kata": "فراديس",
+   "jenis": "isim"
+  },
+  {
+   "kata": "فسيح",
+   "jenis": "isim"
+  },
+  {
+   "kata": "فلاح",
+   "jenis": "isim"
+  },
+  {
+   "kata": "فواتح",
+   "jenis": "isim"
+  },
+  {
+   "kata": "فوات",
+   "jenis": "isim"
+  },
+  {
+   "kata": "فريد",
+   "jenis": "isim"
+  },
+  {
+   "kata": "فتى",
+   "jenis": "isim"
+  },
+  {
+   "kata": "فتي",
+   "jenis": "isim"
+  },
+  {
+   "kata": "فرج",
+   "jenis": "isim",
+   "harakat": {
+    "2": "a"
+   }
+  },
+  {
+   "kata": "فراغ",
+   "jenis": "isim"
+  },
+  {
+   "kata": "فرس",
+   "jenis": "isim",
+   "harakat": {
+    "1": "a",
+    "2": "a"
+   }
+  },
+  {
+   "kata": "فقيه",
+   "jenis": "isim"
+  },
+  {
+   "kata": "فوائد",
+   "jenis": "isim"
+  },
+  {
+   "kata": "فائد",
+   "jenis": "isim"
+  },
+  {
+   "kata": "فضيل",
+   "jenis": "isim"
+  },
+  {
+   "kata": "فضائل",
+   "jenis": "isim"
+  },
+  {
+   "kata": "فصيح",
+   "jenis": "isim"
+  },
+  {
+   "kata": "فصاح",
+   "jenis": "isim"
+  },
+  {
+   "kata": "فناء",
+   "jenis": "isim"
+  },
+  {
+   "kata": "فضاء",
+   "jenis": "isim"
+  },
+  {
+   "kata": "فطين",
+   "jenis": "isim"
+  },
+  {
+   "kata": "فريس",
+   "jenis": "isim"
+  },
+  {
+   "kata": "فرات",
+   "jenis": "isim"
+  },
+  {
+   "kata": "فتاو",
+   "jenis": "isim"
+  },
+  {
+   "kata": "فتوح",
+   "jenis": "isim"
+  },
+  {
+   "kata": "فواق",
+   "jenis": "isim"
+  },
+  {
+   "kata": "فرائد",
+   "jenis": "isim"
+  },
+  {
+   "kata": "فنون",
+   "jenis": "isim"
+  }
+ ]
+}

@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "arabic-transliterator"
+dynamic = ["version"]
+description = "Rule-based Arabic–Latin transliteration in eight systems: Kemenag RI-LPMQ, Nahdliyyin, AA/OO, BaAlwi, ALA-LC, IJMES, DMG"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Ba Alawi Masters Heritage Trust" }]
+requires-python = ">=3.11"
+keywords = ["arabic", "transliteration", "romanization", "quran", "tajwid", "indonesian", "ala-lc", "ijmes", "dmg"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Operating System :: OS Independent",
+  "Natural Language :: Arabic",
+  "Topic :: Text Processing :: Linguistic",
+]
+
+[project.urls]
+Homepage = "https://translit.maktaba.ws"
+Repository = "https://github.com/baalwi-heritage/arabic-transliterator"
+"System profiles" = "https://github.com/baalwi-heritage/transliteration-references"
+
+[project.scripts]
+arabic-transliterator = "arabic_transliterator.__main__:main"
+
+[tool.setuptools]
+packages = ["arabic_transliterator", "arabic_transliterator.systems"]
+
+[tool.setuptools.package-data]
+arabic_transliterator = ["data/*.json"]
+
+[tool.setuptools.dynamic]
+version = { attr = "arabic_transliterator.__version__" }
