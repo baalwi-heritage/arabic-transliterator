@@ -72,6 +72,10 @@ A new system needs only a letter table and a set of switches: see [docs/adding-a
 [MIT](LICENSE). You may use, change, and redistribute this engine, including in commercial and closed-source software, as long as the
 copyright and licence notice is kept. Waqf 2026 by Ba Alawi Masters Heritage Trust.
 
+## Citation
+
+To cite this software, use [doi.org/10.5281/zenodo.25784842](https://doi.org/10.5281/zenodo.25784842).
+
 ## Feedback
 
 Corrections are welcome at **info@baalwi.net** or through an [issue](../../issues). Please include the Arabic text, the system, the

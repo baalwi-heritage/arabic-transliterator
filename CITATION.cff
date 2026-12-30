@@ -1,10 +1,11 @@
 cff-version: 1.2.0
 message: "If you use this software, please cite it as below."
 type: software
-title: "arabic-transliterator: rule-based Arabic–Latin transliteration in eight systems"
+title: "arabic-transliterator: Rule-Based Arabic–Latin Transliteration in Eight Systems"
 authors:
   - name: "Ba Alawi Masters Heritage Trust"
 version: 1.0.0
 date-released: 2026-12-30
 license: MIT
+doi: 10.5281/zenodo.25784842
 repository-code: "https://github.com/baalwi-heritage/arabic-transliterator"
