@@ -24,10 +24,10 @@ Rule-based Arabic–Latin transliteration in eight systems. This is the engine b
 
 ## Installation
 
-Python 3.11 or newer. Download this repository, then run this inside its folder:
+Python 3.11 or newer.
 
 ```
-pip install .
+pip install arabic-transliterator
 ```
 
 ## Use
@@ -57,7 +57,7 @@ The engine reads what is written; it does not guess vowels. Text without ḥarak
 In a test on the complete Qur'an (6,236 verses), about 95% of the words in `lpmq` and 98% in `nahdliyyin` were identical to a published
 Latin text in the same system. The other systems are tested on examples. These figures do not replace checking the results.
 
-Known limits are listed in [docs/limitations.md](docs/limitations.md).
+Known limits are listed in [docs/limitations.md](https://github.com/baalwi-heritage/arabic-transliterator/blob/main/docs/limitations.md).
 
 ## Tests
 
@@ -65,11 +65,11 @@ Known limits are listed in [docs/limitations.md](docs/limitations.md).
 python -m unittest discover -s tests
 ```
 
-A new system needs only a letter table and a set of switches: see [docs/adding-a-system.md](docs/adding-a-system.md).
+A new system needs only a letter table and a set of switches: see [docs/adding-a-system.md](https://github.com/baalwi-heritage/arabic-transliterator/blob/main/docs/adding-a-system.md).
 
 ## Licence
 
-[MIT](LICENSE). You may use, change, and redistribute this engine, including in commercial and closed-source software, as long as the
+[MIT](https://github.com/baalwi-heritage/arabic-transliterator/blob/main/LICENSE). You may use, change, and redistribute this engine, including in commercial and closed-source software, as long as the
 copyright and licence notice is kept. Waqf 2026 by Ba Alawi Masters Heritage Trust.
 
 ## Citation
@@ -78,5 +78,5 @@ To cite this software, use [doi.org/10.5281/zenodo.25784842](https://doi.org/10.
 
 ## Feedback
 
-Corrections are welcome at **info@baalwi.net** or through an [issue](../../issues). Please include the Arabic text, the system, the
+Corrections are welcome at **info@baalwi.net** or through an [issue](https://github.com/baalwi-heritage/arabic-transliterator/issues). Please include the Arabic text, the system, the
 result, and the expected form with its source.

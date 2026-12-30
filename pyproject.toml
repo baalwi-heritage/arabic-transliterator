@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "arabic-transliterator"
 dynamic = ["version"]
-description = "Rule-based Arabic–Latin transliteration in eight systems: Kemenag RI-LPMQ, Nahdliyyin, AA/OO, BaAlwi, ALA-LC, IJMES, DMG"
+description = "Rule-based Arabic–Latin transliteration in eight systems: BaAlwi (English and Indonesian), ALA-LC, IJMES, DMG, Kemenag RI-LPMQ, Nahdliyyin, and AA/OO"
 readme = "README.md"
 license = "MIT"
 license-files = ["LICENSE"]
@@ -23,15 +23,16 @@ classifiers = [
 Homepage = "https://translit.maktaba.ws"
 Repository = "https://github.com/baalwi-heritage/arabic-transliterator"
 "System profiles" = "https://github.com/baalwi-heritage/transliteration-references"
+DOI = "https://doi.org/10.5281/zenodo.25784842"
 
 [project.scripts]
 arabic-transliterator = "arabic_transliterator.__main__:main"
 
 [tool.setuptools]
-packages = ["arabic_transliterator", "arabic_transliterator.systems"]
+packages = ["arabic_transliterator", "arabic_transliterator.data", "arabic_transliterator.systems"]
 
 [tool.setuptools.package-data]
-arabic_transliterator = ["data/*.json"]
+"arabic_transliterator.data" = ["*.json"]
 
 [tool.setuptools.dynamic]
 version = { attr = "arabic_transliterator.__version__" }
